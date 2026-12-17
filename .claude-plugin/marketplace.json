@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "product-manager-plugin",
+      "name": "product-manager-plugin-practice",
       "description": "Natural-language tools for the Product Management API",
       "source": {
         "source": "github",
