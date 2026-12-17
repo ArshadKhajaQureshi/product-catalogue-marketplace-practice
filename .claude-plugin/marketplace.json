@@ -11,8 +11,8 @@
       "description": "Natural-language tools for the Product Management API",
       "source": {
         "source": "github",
-        "repo": "",
-        "ref": "master"
+        "repo": "https://github.com/ArshadKhajaQureshi/product-catalogue-marketplace-practice",
+        "ref": "main"
       }
     }
   ]
